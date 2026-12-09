@@ -1,4 +1,4 @@
-# Experiment 7: PL/SQL – Variables, Control Structures and Loops
+# 7: PL/SQL – Variables, Control Structures and Loops
 
 ## AIM
 To write and execute simple PL/SQL programs using variables, loops, and conditional statements.
@@ -120,7 +120,3 @@ Largest of three number is 15
 
 ### Output:
 ![image](https://github.com/user-attachments/assets/17454c07-8a8f-46f9-9c5a-318ac1b5aeb6)
-
-
-## RESULT
-Thus, the PL/SQL programs using variables, conditionals, and loops were executed successfully.
