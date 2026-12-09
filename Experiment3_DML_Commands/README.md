@@ -1,4 +1,4 @@
-# Experiment 3: DML Commands
+# 3: DML Commands
 
 ## AIM
 To study and implement DML (Data Manipulation Language) commands.
@@ -180,8 +180,3 @@ ORDER BY discounted_price ASC;
 ### Output:
 ![image](https://github.com/user-attachments/assets/d0fe0ae6-63a3-40d9-8105-b79dba0adb99)
 
-## 
-
-
-## RESULT
-Thus, the SQL queries to implement DML commands have been executed successfully.
