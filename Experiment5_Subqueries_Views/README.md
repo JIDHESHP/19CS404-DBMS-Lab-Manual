@@ -1,4 +1,4 @@
-# Experiment 5: Subqueries and Views
+# 5: Subqueries and Views
 
 ## AIM
 To study and implement subqueries and views.
@@ -164,8 +164,3 @@ WHERE ADDRESS='Delhi';
 
 **Output:**
 ![image](https://github.com/user-attachments/assets/16d988df-1f89-405d-acfe-b74836b1ae64)
-
-
-
-## RESULT
-Thus, the SQL queries to implement subqueries and views have been executed successfully.
