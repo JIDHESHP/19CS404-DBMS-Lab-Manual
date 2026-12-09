@@ -1,4 +1,4 @@
-# Experiment 2: DDL Commands
+# 2: DDL Commands
 
 ## AIM
 To study and implement DDL commands and different types of constraints.
@@ -311,10 +311,3 @@ ADD COLUMN net_salary number;
 **Output:**
 
 ![image](https://github.com/user-attachments/assets/069fcc9f-5be0-400e-9cea-ae0a057886b6)
-
-## COMPLETION GRADES
-![image](https://github.com/user-attachments/assets/292189eb-909e-4c0d-9f42-44ebd02128a3)
-
-
-## RESULT
-Thus, the SQL queries to implement different types of constraints and DDL commands have been executed successfully.
